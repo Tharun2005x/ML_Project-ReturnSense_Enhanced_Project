@@ -1,0 +1,78 @@
+{
+  "model_name": "Logistic Regression",
+  "target": "returned",
+  "features": [
+    "customer_age",
+    "product_price",
+    "discount_percent",
+    "product_rating",
+    "past_purchase_count",
+    "past_return_rate",
+    "delivery_delay_days",
+    "session_length_minutes",
+    "num_product_views",
+    "device_type",
+    "product_category",
+    "shipping_method",
+    "payment_method",
+    "used_coupon"
+  ],
+  "numeric_features": [
+    "customer_age",
+    "product_price",
+    "discount_percent",
+    "product_rating",
+    "past_purchase_count",
+    "past_return_rate",
+    "delivery_delay_days",
+    "session_length_minutes",
+    "num_product_views",
+    "used_coupon"
+  ],
+  "categorical_features": [
+    "device_type",
+    "product_category",
+    "shipping_method",
+    "payment_method"
+  ],
+  "metrics": {
+    "model": "Logistic Regression",
+    "accuracy": 0.5651666666666667,
+    "precision": 0.5401656454110835,
+    "recall": 0.5634218289085545,
+    "f1": 0.5515486953831346,
+    "roc_auc": 0.5886817980174579,
+    "pr_auc": 0.5581701875508818
+  },
+  "random_state": 42,
+  "dataset": {
+    "training_records": 200000,
+    "columns": 15,
+    "input_features": 14,
+    "train_records": 140000,
+    "validation_records": 30000,
+    "test_records": 30000
+  },
+  "cross_validation": {
+    "accuracy": 0.5523928669441918,
+    "f1": 0.47878488935135405,
+    "roc_auc": 0.5678146907572253
+  },
+  "best_parameters": {
+    "model__n_estimators": 160,
+    "model__min_samples_leaf": 1,
+    "model__max_features": "sqrt",
+    "model__max_depth": 12
+  },
+  "confusion_matrix": {
+    "true_negative": 8933,
+    "false_positive": 6829,
+    "false_negative": 6216,
+    "true_positive": 8022
+  },
+  "error_counts": {
+    "Correct": 16955,
+    "False Positive": 6829,
+    "False Negative": 6216
+  }
+}
